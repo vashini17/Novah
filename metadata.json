@@ -1,0 +1,6 @@
+{
+  "name": "NOVAH — Adaptive Gesture Interaction",
+  "description": "Interactive industrial-design exhibition and product showcase for NOVAH, an adaptive gesture recognition system built around the movements that work for you.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
